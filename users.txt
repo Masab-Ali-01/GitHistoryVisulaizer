@@ -1,4 +1,0 @@
-101,Ali Khan,ali,3B36336B6869
-102,Masab Ali,masabAli,6B68696E
-103,masab,ali123,6B68696E
-104,dw1234,dde,6B68696E
